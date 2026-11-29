@@ -32,8 +32,8 @@
   <tr>
     <td width="50%" valign="top">
       <h4>🏆 LeetCode</h4>
-      Rating: <b>2004</b><br>
-      Top <b>2.55%</b> globally
+      Rating: <b>2023</b><br>
+      Top <b>2.35%</b> globally
     </td>
     <td width="50%" valign="top">
       <h4>🟣 Codeforces</h4>
