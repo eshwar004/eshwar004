@@ -30,6 +30,18 @@
 
 <table>
   <tr>
+  <td width="50%" valign="top">
+    <h4>🏆 ICPC 2026 — 2x Regionalist</h4>
+    Selected for both <b>Asia West Amritapuri</b> and
+    <b>Asia West Kanpur Regional</b> contests.
+  </td>
+  <td width="50%" valign="top">
+    <h4>🏆 LeetCode</h4>
+    Rating: <b>2023</b><br>
+    Top <b>2.35%</b> globally
+  </td>
+</tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>🏆 LeetCode</h4>
       Rating: <b>2023</b><br>
